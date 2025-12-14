@@ -1,0 +1,55 @@
+.company-info {
+  padding: 60px 0;
+  background-color: white;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.info-card {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 10px;
+  border-left: 4px solid #2563eb;
+}
+
+.info-card h3 {
+  color: #1e293b;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.info-card p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.target-markets {
+  text-align: center;
+}
+
+.target-markets h3 {
+  color: #1e293b;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.market-flags {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.market-flag {
+  background: #f1f5f9;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
